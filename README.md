@@ -105,5 +105,6 @@ Python-based monitoring system for marine data.
 ### 💬 *"First, solve the problem. Then, write the code."*
 
 </div>
+<img src="https://raw.githubusercontent.com/neerajkraj/neerajkraj/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%"/>
